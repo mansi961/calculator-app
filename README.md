@@ -83,13 +83,17 @@ hiding the complexity of the five subsystems beneath.
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/<your-username>/calculator-app.git
+git clone https://github.com/mansi961/calculator-app.git
 cd calculator-app
 
 # 2. Create and activate a virtual environment
 python3 -m venv venv
 source venv/bin/activate      # macOS / Linux
 # venv\Scripts\activate       # Windows
+
+# Note: the venv/ folder is listed in .gitignore and is NOT pushed to GitHub.
+# Every developer must create their own local virtual environment using the
+# steps above. All required packages are listed in requirements.txt.
 
 # 3. Install dependencies
 pip install -r requirements.txt
